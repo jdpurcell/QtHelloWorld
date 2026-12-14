@@ -30,7 +30,7 @@ jobs:
         uses: jdpurcell/install-qt-action@staging
         with:
           version: ${{ matrix.qtVersion }}
-          arch: ${{ matrix.qtArch }}
+          arch: ${{ matrix.qtArch  }}
           cache: false
           use-naqt: true
           setup-python: false
